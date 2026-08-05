@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Scan Result</title>
+</head>
+<body>
+
+<h2>Email Scan Result</h2>
+
+<h3>Status: {{ result.status }}</h3>
+
+<p>
+<b>Risk Level:</b> {{ result.level }}
+</p>
+
+<p>
+<b>Score:</b> {{ result.score }}
+</p>
+
+<p>
+<b>Reason:</b>
+</p>
+
+<ul>
+{% for reason in result.reason %}
+    <li>{{ reason }}</li>
+{% endfor %}
+</ul>
+
+<br>
+
+<a href="/scan">
+    Scan Another Email
+</a>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+<h2>🛡️ FileShield Security Monitor</h2>
+
+
+<a href="/file_upload" class="btn btn-success mb-3">
+    📤 Upload File
+</a>
+
+<a href="/run_file_scan" class="btn btn-primary mb-3">
+    🔍 Run File Scan
+</a>
+
+
+<hr>
+
+
+<!-- Protected Files -->
+
+<h4>📁 Protected Files</h4>
+
+{% if files %}
+
+<table class="table table-bordered">
+
+<tr>
+    <th>File Name</th>
+    <th>File Path</th>
+    <th>Owner</th>
+    <th>Status</th>
+    <th>Hash</th>
+</tr>
+
+
+{% for file in files %}
+
+<tr class="table-success">
+
+<td>
+{{ file.filename }}
+</td>
+
+
+<td>
+{{ file.filepath }}
+</td>
+
+
+<td>
+{{ file.owner }}
+</td>
+
+
+<td>
+✅ Protected
+</td>
+
+
+<td style="font-size:12px;">
+{{ file.file_hash }}
+</td>
+
+
+</tr>
+
+
+{% endfor %}
+
+</table>
+
+
+{% else %}
+
+<p>No protected files uploaded.</p>
+
+{% endif %}
+
+
+
+<hr>
+
+
+<!-- Security Alerts -->
+
+<h4>🚨 Security Alerts</h4>
+
+
+{% if alerts %}
+
+
+<table class="table table-bordered">
+
+
+<tr>
+    <th>File Name</th>
+    <th>Old Hash</th>
+    <th>New Hash</th>
+    <th>Status</th>
+    <th>Time</th>
+</tr>
+
+
+
+{% for alert in alerts %}
+
+
+<tr class="table-danger">
+
+
+<td>
+{{ alert.filename }}
+</td>
+
+
+<td style="font-size:12px;">
+{{ alert.old_hash }}
+</td>
+
+
+<td style="font-size:12px;">
+{{ alert.new_hash }}
+</td>
+
+
+<td>
+🚨 {{ alert.status }}
+</td>
+
+
+<td>
+{{ alert.time }}
+</td>
+
+
+</tr>
+
+
+{% endfor %}
+
+
+</table>
+
+
+{% else %}
+
+
+<p>✅ No security alerts detected.</p>
+
+
+{% endif %}
+
+
+
+</div>
+
+
+{% endblock %}

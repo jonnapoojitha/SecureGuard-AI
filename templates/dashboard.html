@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SecureGuard_AI Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<style>
+
+body{
+
+background:
+linear-gradient(135deg,#020617,#0f172a);
+
+color:white;
+
+font-family:Arial;
+
+}
+
+
+
+.navbar{
+
+background:#020617;
+
+box-shadow:0 0 20px cyan;
+
+}
+
+
+
+.brand{
+
+color:#22d3ee;
+
+font-size:25px;
+
+font-weight:bold;
+
+}
+
+
+
+.status-box{
+
+background:rgba(255,255,255,0.08);
+
+padding:20px;
+
+border-radius:20px;
+
+box-shadow:0 0 20px rgba(0,255,255,.2);
+
+}
+
+
+
+.stat-card{
+
+border-radius:20px;
+
+padding:20px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+
+.stat-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+
+
+.feature-card{
+
+background:#111827;
+
+padding:25px;
+
+border-radius:20px;
+
+height:170px;
+
+color:white;
+
+}
+
+
+
+.feature-card:hover{
+
+box-shadow:0 0 25px cyan;
+
+transform:translateY(-5px);
+
+transition:.3s;
+
+}
+
+
+
+a{
+
+text-decoration:none;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar navbar-dark p-3">
+
+
+<div class="container">
+
+
+<span class="brand">
+
+🛡 SecureGuard_AI
+
+</span>
+
+
+<a href="/logout" class="btn btn-danger">
+
+Logout
+
+</a>
+
+
+</div>
+
+
+</nav>
+
+
+
+<div class="container mt-4">
+
+
+<h1 class="text-center">
+
+Security Operations Dashboard
+
+</h1>
+
+
+<p class="text-center text-secondary">
+
+AI Powered Cyber Threat Monitoring System
+
+</p>
+
+
+
+<div class="status-box mt-4">
+
+
+<h4>
+
+🟢 System Status
+
+</h4>
+
+
+<p>
+
+🟢 MailGuard AI : Active
+
+</p>
+
+
+<p>
+
+🟢 FileShield : Active
+
+</p>
+
+
+<p>
+
+🟢 Database : Connected
+
+</p>
+
+
+<p>
+
+🤖 AI Threat Detection : Enabled
+
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- Statistics -->
+
+
+<div class="row mt-4">
+
+
+<div class="col-md-3">
+
+<div class="stat-card bg-primary">
+
+<h1>{{total}}</h1>
+
+<h5>Total Scans</h5>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-md-3">
+
+<div class="stat-card bg-success">
+
+<h1>{{safe}}</h1>
+
+<h5>Safe Emails</h5>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-md-3">
+
+<div class="stat-card bg-danger">
+
+<h1>{{blocked}}</h1>
+
+<h5>Blocked Threats</h5>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-md-3">
+
+<div class="stat-card bg-info">
+
+<h1>{{detection_rate}}%</h1>
+
+<h5>Detection Rate</h5>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- Modules -->
+
+
+<h2 class="mt-5">
+
+Security Modules
+
+</h2>
+
+
+<div class="row mt-3">
+
+
+
+<div class="col-md-4">
+
+<a href="/scan">
+
+<div class="feature-card">
+
+<h3>📧 MailGuard AI</h3>
+
+<p>
+
+Phishing email detection
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<a href="/url_scanner">
+
+<div class="feature-card">
+
+<h3>🔗 URL Scanner</h3>
+
+<p>
+
+Malicious link analysis
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<a href="/attachment_scanner">
+
+<div class="feature-card">
+
+<h3>📎 Attachment Scanner</h3>
+
+<p>
+
+File threat detection
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+
+<div class="col-md-4 mt-4">
+
+<a href="/history">
+
+<div class="feature-card">
+
+<h3>📜 Scan History</h3>
+
+<p>
+
+View previous scans
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+
+<div class="col-md-4 mt-4">
+
+<a href="/analytics">
+
+<div class="feature-card">
+
+<h3>📊 Analytics</h3>
+
+<p>
+
+Security insights
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+
+<div class="col-md-4 mt-4">
+
+<a href="/security_monitor">
+
+<div class="feature-card">
+
+<h3>🛡 FileShield</h3>
+
+<p>
+
+File integrity monitoring
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</body>
+
+</html>

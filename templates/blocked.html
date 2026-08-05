@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blocked Emails - MailGuard</title>
+</head>
+
+<body>
+
+<h2>Blocked Emails</h2>
+
+{% for email in emails %}
+
+<hr>
+
+<p><b>Sender:</b> {{email.sender}}</p>
+
+<p><b>Subject:</b> {{email.subject}}</p>
+
+<p><b>Status:</b> {{email.status}}</p>
+
+<p><b>Reason:</b> {{email.reason}}</p>
+
+{% else %}
+
+<p>No blocked emails found.</p>
+
+{% endfor %}
+
+</body>
+</html>
