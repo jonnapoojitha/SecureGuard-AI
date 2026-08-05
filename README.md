@@ -2,9 +2,11 @@
 
 ## AI-Powered Email Threat Detection & File Integrity Monitoring System
 
-## 📌 Project Overview
+### 📌 Project Overview
 
-SecureGuard-AI is a cybersecurity application developed using Python Flask that helps detect phishing emails, malicious URLs, suspicious attachments, and unauthorized file modifications. It combines AI-based email threat detection with file integrity monitoring to improve system security.
+SecureGuard-AI is a cybersecurity application developed using Python Flask that detects phishing emails, malicious URLs, suspicious attachments, and unauthorized file modifications. It combines AI-based email threat detection with file integrity monitoring to improve system security.
+
+---
 
 ## ✨ Features
 
@@ -17,6 +19,8 @@ SecureGuard-AI is a cybersecurity application developed using Python Flask that 
 - 📜 Scan History
 - 🚨 Real-time Security Alerts
 
+---
+
 ## 🛠️ Technologies Used
 
 - Python
@@ -28,6 +32,8 @@ SecureGuard-AI is a cybersecurity application developed using Python Flask that 
 - SHA-256 Hashing
 - Machine Learning
 
+---
+
 ## 🚀 Installation
 
 ```bash
@@ -37,7 +43,9 @@ pip install -r requirements.txt
 python app.py
 ```
 
-## 🎯 Project Modules
+---
+
+## 📂 Project Modules
 
 - User Authentication
 - Email Threat Detection
@@ -47,6 +55,8 @@ python app.py
 - Security Dashboard
 - Scan History
 
+---
+
 ## 🔮 Future Enhancements
 
 - AI Model Improvements
@@ -54,8 +64,14 @@ python app.py
 - Email Notifications
 - Advanced Malware Detection
 
+---
+
 ## 👩‍💻 Author
 
 **Jonna Poojitha**
 
 B.Tech – Computer Science & Engineering
+
+---
+
+⭐ If you found this project useful, please give it a **Star** on GitHub.
